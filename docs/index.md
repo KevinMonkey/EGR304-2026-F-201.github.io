@@ -59,3 +59,6 @@ This table follows our main requirements from the [Product Requirements](04-Prod
 | 6.1 Stop at any time | STOP button on the main board | Pressed STOP in the middle of a fill | Pass |
 | 2.6 No unintended dispensing | Cole's no-flow fault and the main board's cup sensor | Pinched the tube, and lifted the cup mid-fill | Pass |
 | 3.3, 3.4 Show status while filling and when done | Main board prints the status to a laptop | Watched the messages during a fill | Partial: needs a laptop, no display yet (see [Version 2.0](08-Version-2.md)) |
+
+
+Added stuff
