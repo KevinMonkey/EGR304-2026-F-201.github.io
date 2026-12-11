@@ -1,6 +1,6 @@
 site_name: EGR304 Team Report
-site_url: https://egr304-2026-f-201.github.io/
-repo_url: https://github.com/EGR304-2026-F-201/EGR304-2026-F-201.github.io
+site_url: 
+repo_url: 
 edit_uri: edit/main/docs/
 theme:
   name: material
